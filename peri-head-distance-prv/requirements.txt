@@ -1,0 +1,19 @@
+# Stage 1 — processed data conversion (spike times, trials, opto epochs)
+pynwb>=2.5.0
+pandas>=1.5.0
+openpyxl>=3.0.0
+numpy>=1.21.0
+scipy>=1.8.0      # .mat file loading (v5 format)
+h5py>=3.0.0       # .mat file loading (v7.3/HDF5 format)
+python-dateutil>=2.8.0
+
+# Validation (optional, used with --validate flag)
+nwbinspector>=0.4.0
+dandi>=0.75.0
+
+# Local manuscript inspection and plotting utilities
+pypdf>=6.0.0
+matplotlib>=3.8.0
+
+# Stage 2 — raw data conversion (future: Blackrock NSx/NEV + videos)
+# neuroconv[blackrock,video]>=0.4.0

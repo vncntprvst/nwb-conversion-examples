@@ -1,0 +1,36 @@
+# This repo holds CODE examples only — not datasets.
+# Raw / processed / result data should be downloaded from DANDI, not committed.
+
+# Raw & large data formats
+*.mat
+*.nsx
+*.ns2
+*.ns5
+*.ns6
+*.nev
+*.ccf
+*.dat
+*.mp4
+*.nwb
+*.xlsx
+
+# Result/derived tables (regenerate from the deposited NWB files)
+unit_tuning_summary.csv
+figure_unit_manifest.csv
+cutting_sp_merged_data.csv
+
+# Secrets
+.env
+*token*.txt
+*access*.txt
+*.key
+
+# Python / env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# OS
+.DS_Store
+Thumbs.db
